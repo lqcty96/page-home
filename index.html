@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>発展問題完了</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      overflow: hidden;
+    }
+
+    #horror {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      z-index: 9999;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ホラー画像 -->
+  <img id="horror" src="images/horror.png" alt="">
+
+  <script>
+    // 3秒後にホラー画像を表示
+    setTimeout(function() {
+      document.getElementById("horror").style.display = "block";
+    }, 3000);
+  </script>
+
+</body>
+</html>
